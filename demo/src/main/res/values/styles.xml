@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_title">Glass Signal</string>
+    <style name="GlassSignalTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#9EE9EE</item>
+        <item name="android:windowBackground">#080F16</item>
+        <item name="android:statusBarColor">#080F16</item>
+        <item name="android:navigationBarColor">#080F16</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
