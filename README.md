@@ -12,6 +12,9 @@ ApertureGlass draws a refractive glass surface over a bitmap supplied by your ow
 
 *Desktop Skia preview of the unmodified project shader with the High Refraction preset; not an Android device recording or a performance benchmark. [Still image and reproduction details](docs/preview/README.md).*
 
+
+[![Android CI](https://img.shields.io/badge/Android%20build%20%26%20lint-passed-brightgreen)](https://github.com/dodode725/ApertureGlass/actions/runs/51562025549) — [Verified source commit `c40c16d` (2026-12-24)](https://github.com/dodode725/ApertureGlass/actions/runs/51562025549). Device execution not covered.
+
 ## What it does
 
 - Rounded rectangles, capsules, circles and asymmetric lens shapes.

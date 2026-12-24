@@ -12,6 +12,9 @@
 
 ※ Android実機動画ではなく、同じAGSLソースをデスクトップSkiaで描画した比較です。[再現方法](docs/preview/README.md)
 
+
+[![Android CI](https://img.shields.io/badge/Android%20build%20%26%20lint-passed-brightgreen)](https://github.com/dodode725/ApertureGlass/actions/runs/51562025549) — [公開ソース `c40c16d` のビルド・Lint成功（2026-12-24）](https://github.com/dodode725/ApertureGlass/actions/runs/51562025549)。Android実機動作とは別の検証です。
+
 ## 特徴
 
 - カプセル、円、角丸長方形、非対称形状。
